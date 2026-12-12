@@ -1,1 +1,41 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#352F44"/><meta name="description" content="Hi! I'm Andrew Nakamoto, and this is my website. Come see what I've been working on!"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><title>Andrew Nakamoto</title><script>!function(){var e=sessionStorage.redirect;delete sessionStorage.redirect,e&&e!=location.href&&history.replaceState(null,null,e)}()</script><script defer="defer" src="/static/js/main.2c2c1d73.js"></script><link href="/static/css/main.a9de4378.css" rel="stylesheet"></head><body style="background-color:#352f44"><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#352F44" />
+    <meta
+      name="description"
+      content="Hi! I'm Andrew Nakamoto, and this is my website. Come see what I've been working on!"
+    />
+    <link rel="apple-touch-icon" href="/logo192.png" />
+    <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+    <link rel="manifest" href="/manifest.json" />
+    <title>Andrew Nakamoto</title>
+
+    <!-- https://www.smashingmagazine.com/2016/08/sghpa-single-page-app-hack-github-pages/ -->
+    <script>
+      (function(){
+        var redirect = sessionStorage.redirect;
+        delete sessionStorage.redirect;
+        if (redirect && redirect != location.href) {
+          history.replaceState(null, null, redirect);
+
+        }
+        else {
+
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BkpTK9By.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-NAZQzTz_.css">
+  </head>
+  <body style="background-color:#352F44;">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
